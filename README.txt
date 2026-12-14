@@ -1,0 +1,3 @@
+Deploy on Cloudflare Pages using Git integration (free tier subject to limits).
+Create a GitHub repository and upload all files and folders in this package, preserving paths. In Cloudflare dashboard, Workers & Pages > Create > Pages > Connect to Git. Select the repository, framework None, no build command, output directory . (repository root). Deploy. Open the resulting pages.dev URL in Safari, Share > Add to Home Screen.
+Do not use static-only drag-and-drop deployment: the functions/api folder requires Pages Functions deployment. No credentials are needed. Public upstream APIs may rate limit or fail. No trading execution. Signals are experimental. Countdown is trading close, not necessarily settlement time.
